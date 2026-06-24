@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "soSd6eFYNr06O7_zXBXTn"
+uri = "file://artifacts/socialsphere/src/assets/avatar1.png"
+type = "image"
+title = "Avatar portrait neon colors"
+
+[[generated]]
+id = "GRH2QozpKaNjJ2FmNvkp4"
+uri = "file://artifacts/socialsphere/src/assets/avatar2.png"
+type = "image"
+title = "Avatar portrait modern minimal"
+
+[[generated]]
+id = "5Eytyb78FROTF823e8O3y"
+uri = "file://artifacts/socialsphere/src/assets/avatar3.png"
+type = "image"
+title = "Avatar portrait vibrant abstract"
+
+[[generated]]
+id = "40-b-GpxvMedRW6CxzJQe"
+uri = "file://artifacts/socialsphere/src/assets/avatar4.png"
+type = "image"
+title = "Avatar portrait moody cinematic"
+
+[[generated]]
+id = "chDnCoqiEWN4PDi5GXeSj"
+uri = "file://artifacts/socialsphere/src/assets/avatar5.png"
+type = "image"
+title = "Avatar portrait futuristic tech"
+
+[[generated]]
+id = "6-QDReYS-xPUrdnuTqeW5"
+uri = "file://artifacts/socialsphere/src/assets/avatar6.png"
+type = "image"
+title = "Avatar portrait energetic pop"
+
+[[generated]]
+id = "bdfIYNG5i8J3v7NbGDpYF"
+uri = "file://artifacts/socialsphere/src/assets/avatar7.png"
+type = "image"
+title = "Avatar portrait nature ethereal"
+
+[[generated]]
+id = "Bk5Oq4kpqvrFfI91fn9Xi"
+uri = "file://artifacts/socialsphere/src/assets/avatar8.png"
+type = "image"
+title = "Avatar portrait urban gritty"
+
+[[generated]]
+id = "d3Ofy80JoUWuwyn5haRrJ"
+uri = "file://artifacts/socialsphere/src/assets/post1.png"
+type = "image"
+title = "Post image futuristic city"
+
+[[generated]]
+id = "zhFOZGpFaSoP2xzrqeXx1"
+uri = "file://artifacts/socialsphere/src/assets/post2.png"
+type = "image"
+title = "Post image abstract 3d fluid"

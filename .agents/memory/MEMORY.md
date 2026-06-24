@@ -1,0 +1,1 @@
+- [SocialSphere AI setup](socialsphere-setup.md) — bcrypt needs `pnpm approve-builds` and lib declarations must be rebuilt after schema changes
